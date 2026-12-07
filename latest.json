@@ -1,11 +1,11 @@
 {
-  "version": "0.7.9",
-  "notes": "Nossa Grana 0.7.9",
-  "pub_date": "2026-12-07T04:09:40.147Z",
+  "version": "0.7.10",
+  "notes": "Nossa Grana 0.7.10",
+  "pub_date": "2026-12-07T16:02:46.887Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSeC9UdXJSTlZSaWpDdURwZzN2a1BFd0lwZ1dyM1FMMzM0bmxqcWxXaW5kVGdBV09uVWxIYzlpeEk5aUc5bGNVN1pwWlBjV2hraFd2d1dEWlR4ODFkbW5Nbi9Zb2hsNEF3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NjE2NTc5CWZpbGU6Tm9zc2EgR3JhbmFfMC43LjlfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNy45CnZ2alVZdEpGd2N6VGlnVWRPN2dib2g5aGxyb1IyUHVIMkpMbnNRYmpIMmJzd21WTi9mS05Zck1nc2VhaDRQSmlGeEVwRnY0aGdIYnFSS3p3NHhSVUR3PT0K",
-      "url": "https://raw.githubusercontent.com/yJuanReis/nossa-grana-releases/main/versoes/Nossa-Grana_0.7.9_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSeC9UdXJSTlZSaWhwNU03a3R6NXJFT0kvYm8rbFBYdzZCTW1HMWE1NlBuUENnWWkxS2d5MFZGYU9aczQ1K0dqYkVuY2MwTWYwbGZtQ1k3SFliZERDOXlTZi8rbnhKZkFRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NjU5MzY2CWZpbGU6Tm9zc2EgR3JhbmFfMC43LjEwX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMTAKSlZkUUo4RjlLeUlPSllBeHF0VnNZNGNvOEs2M2R0TDEzaGoxR1B5V1pwOUZTTEdzOWhsZ1ZiVUZVOEJsR05tQWhlbHhSbXFMS3lVa1IrMm9PaHpPQ2c9PQo=",
+      "url": "https://raw.githubusercontent.com/yJuanReis/nossa-grana-releases/main/versoes/Nossa-Grana_0.7.10_x64-setup.exe"
     }
   }
 }
